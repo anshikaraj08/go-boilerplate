@@ -1,0 +1,48 @@
+# ---- Go (my guess; lines 1–31 weren't visible) ----
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test files
+*.test
+*.out
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# ---- From the video ----
+# Dev
+tmp/*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build Outputs
+out/
+build
+dist
+tmp
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.pem
+
+tsconfig.tsbuildinfo
+.env
+.turbo
+.vscode
+
+Go-Boiler-Plate
