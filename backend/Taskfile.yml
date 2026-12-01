@@ -21,7 +21,7 @@ tasks:
   run:
     desc: run the cmd/Go-Boiler-Plate application
     cmds:
-    - go run ./cmd/Go-Boiler-Plate
+    - go run ./cmd/Go-Boiler-Plate 
 
   migrations:new:
     desc: create a new database migration
